@@ -408,23 +408,20 @@ function newClass(){
   draw(true);
 }
 function renderClassSetup(){
-  const shareUrl=classShareUrl();
   el.innerHTML='<article class="panel quiz"><h2>Jogar com a turma</h2>'+zh('全班計分')+
-    '<p class="guidance">Projeta esta página. A turma responde em voz alta e o professor regista uma resposta por pergunta.'+zh('老師投影此頁，學生口頭回答，由老師在同一部裝置輸入答案。')+'</p>'+
-    '<div class="class-fields"><label for="class-count">Quem joga? '+zh('計分方式')+
+    '<div class="class-fields" style="margin-top:14px"><label for="class-count">Quem joga? '+zh('計分方式')+
     '<select id="class-count"><option value="1">Turma inteira · 全班合計</option><option value="2">2 equipas · 兩隊</option><option value="3">3 equipas · 三隊</option><option value="4">4 equipas · 四隊</option></select></label>'+
     '<label for="class-pack">Perguntas '+zh('選擇題組')+'<select id="class-pack"><option value="comic">Banda desenhada · 入門漫畫</option><option value="practice">Mais prática · 進階練習</option><option value="all">As duas séries · 全部題目</option></select></label></div>'+
     '<p id="round-plan" class="round-plan" aria-live="polite"></p>'+
-    '<div class="actions"><button class="darkbtn" data-action="begin-class">Começar '+zh('開始計分')+' →</button><button class="lightbtn" data-action="copy-class-link">🔗 Copiar link da turma '+zh('複製課堂連結')+'</button><span id="copyStatus" class="copy-note" aria-live="polite"></span></div>'+
-    '<p class="small" style="margin-top:10px">Link direto: <code>'+shareUrl+'</code></p></article>';
+    '<div class="actions"><button class="darkbtn" data-action="begin-class">Começar '+zh('開始計分')+' →</button><button class="lightbtn" data-action="copy-class-link">🔗 Copiar link '+zh('複製連結')+'</button><span id="copyStatus" class="copy-note" aria-live="polite"></span></div></article>';
   updateRoundPlan();
 }
 function updateRoundPlan(){
   const count=Number(el.querySelector('#class-count').value);
   const length=classLength(el.querySelector('#class-pack').value,count);
   el.querySelector('#round-plan').innerHTML=count===1
-    ?length+' perguntas. Cada resposta certa vale 1 ponto.'+zh('共 '+length+' 題，每答對一題，全班得 1 分。')
-    :length+' perguntas, '+length/count+' por equipa. As equipas jogam à vez. Cada resposta certa vale 1 ponto.'+zh('共 '+length+' 題，每隊輪流作答 '+length/count+' 題，每答對一題得 1 分。');
+    ?length+' perguntas.'+zh('共 '+length+' 題。')
+    :length+' perguntas · '+length/count+' por equipa.'+zh('共 '+length+' 題，每隊 '+length/count+' 題。');
 }
 const teamIcons=['🥐','🗺️','💬','🛂'];
 function scoreBoard(){
