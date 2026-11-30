@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ficha de Revisão (3 Aulas) · Português M1 (Unidades 1–6)</title>
+<style>
+:root{
+  --ink:#1d2233;
+  --muted:#4a5368;
+  --line:#262b3d;
+  --soft:#f6f4ec;
+  --ans:#b81d24;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#e6e1d3;
+  color:var(--ink);
+  font:16px/1.46 "Avenir Next","Helvetica Neue",Arial,"PingFang HK","Microsoft JhengHei",sans-serif;
+}
+button,a{font:inherit;cursor:pointer}
+.toolbar{
+  position:sticky;top:0;z-index:20;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding:10px 20px;
+  background:#26213e;color:#fff9e9;
+  border-bottom:3px solid #141024;
+}
+.toolbar-left{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-weight:750}
+.toolbar-badge{background:#ffdd61;color:#26213e;padding:3px 10px;border-radius:6px;font-weight:800;text-decoration:none}
+.toolbar-btns{display:flex;gap:8px;flex-wrap:wrap}
+.tbtn{
+  border:2px solid #fff9e9;border-radius:8px;
+  background:#3c2d78;color:#fff;
+  padding:6px 13px;font-size:16px;font-weight:650;text-decoration:none;
+}
+.tbtn[aria-pressed="true"]{background:#ffdd61;color:#26213e;border-color:#ffdd61}
+.tbtn.print{background:#bbec80;color:#1d2233;border-color:#bbec80;font-weight:800}
+
+.sheet{
+  width:210mm;
+  max-width:100%;
+  margin:18px auto;
+  background:#fff;
+  padding:12mm 14mm;
+  box-shadow:0 6px 24px rgba(0,0,0,.14);
+}
+.zh{display:none;color:#455065;font-weight:500}
+.bilingual .zh{display:inline}
+.bilingual .zh-block{display:block;margin-top:2px}
+
+/* School Header Table */
+.hdr-tbl{width:100%;border-collapse:collapse;margin-bottom:12px;font-size:16px}
+.hdr-tbl td{border:1.8px solid var(--line);padding:6px 10px;vertical-align:middle}
+.hdr-center{text-align:center;font-weight:750;line-height:1.35}
+.hdr-title{font-size:18px;font-weight:800;letter-spacing:.02em;margin-top:2px}
+.web-banner{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  background:var(--soft);border:1.8px solid var(--line);border-radius:9px;
+  padding:7px 12px;margin-bottom:12px;font-size:16px;
+}
+.web-banner code{font-weight:800;font-size:16px;background:#fff;padding:1px 6px;border-radius:4px;border:1px solid #b5b8c4}
+
+/* Lesson Headers */
+.step-head{
+  display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;
+  padding:6px 11px;margin:10px 0 9px;
+  border:1.8px solid var(--line);border-left-width:8px;border-radius:7px;
+  background:#f8f7f2;font-weight:800;font-size:17px;
+}
+.step-1{border-left-color:#ffca28;background:#fffbe8}
+.step-2{border-left-color:#68b836;background:#f3fbe8}
+.step-3{border-left-color:#563eb1;background:#f4f0ff}
+.step-tag{font-size:16px;font-weight:700;color:#384157}
+
+h3{margin:10px 0 5px;font-size:16px;font-weight:800}
+p{margin:0 0 6px}
+
+/* Tables & Grids */
+.tbl{width:100%;border-collapse:collapse;margin:5px 0 11px;font-size:16px}
+.tbl th,.tbl td{border:1.5px solid var(--line);padding:6px 8px;text-align:center;vertical-align:middle}
+.tbl th{background:#f1efe6;font-weight:800}
+.tbl td.subj{text-align:left;font-weight:750;background:#faf9f4;width:24%}
+.given{font-weight:750;color:#1d2233}
+
+/* Write lines & blanks */
+.blank{
+  display:inline-block;min-width:92px;border-bottom:1.7px solid var(--line);
+  padding:0 5px;text-align:center;line-height:1.25;
+}
+.blank.sm{min-width:60px}
+.blank.lg{min-width:155px}
+.line-write{
+  border-bottom:1.6px solid #454c5e;
+  min-height:26px;margin:3px 0 8px;padding:1px 6px;
+}
+.passport-write{
+  border:2px solid var(--line);border-radius:10px;padding:9px 13px;background:#fffdf6;margin-bottom:8px;
+}
+.passport-write p{line-height:1.95;margin:0}
+
+/* Word Bank & Flags */
+.word-bank{
+  display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;
+  border:1.5px solid var(--line);border-radius:7px;padding:6px 10px;margin:5px 0 9px;
+  background:#faf9f4;font-weight:750;
+}
+.flag-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:5px 0 11px;
+}
+.flag-cell{
+  border:1.5px solid var(--line);border-radius:8px;padding:7px;text-align:center;
+}
+.flag-svg{width:92px;height:60px;border:1.5px solid #2b3040;border-radius:4px;display:block;margin:0 auto 5px}
+.flag-line{border-bottom:1.6px solid var(--line);min-height:25px;margin-top:3px;font-weight:750}
+
+.item-list{margin:4px 0 10px;padding-left:22px}
+.item-list li{margin:6px 0;line-height:1.6}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:6px 20px}
+
+/* Matching & Oral */
+.match-tbl,.oral-tbl{width:100%;border-collapse:collapse;margin:5px 0 8px;font-size:16px}
+.match-tbl td{border:1.5px solid var(--line);padding:5px 9px;width:50%;text-align:left}
+.oral-tbl td{border:1.5px solid var(--line);padding:5px 9px;width:33.33%;text-align:left}
+.ans-grid{width:270px;margin:5px auto 10px;border-collapse:collapse}
+.ans-grid th,.ans-grid td{border:1.5px solid var(--line);padding:4px 12px;text-align:center;height:28px}
+.ans-grid th{background:#f1efe6}
+
+/* Reading Box */
+.reading-grid{
+  display:grid;grid-template-columns:.92fr 1.28fr;gap:13px;
+  border:1.8px solid var(--line);border-radius:9px;padding:10px 12px;margin:5px 0 10px;
+}
+.reading-text{
+  background:#faf8f0;border:1.5px solid #c6c1b1;border-radius:8px;padding:10px 12px;
+  line-height:1.58;font-size:16px;
+}
+.reading-qs ol{margin:0;padding-left:20px}
+.reading-qs li{margin-bottom:6px}
+
+/* Answer Key & Teacher Script */
+.ans{display:none;color:var(--ans);font-weight:800}
+.show-ans .ans{display:inline}
+.teacher-box{
+  display:none;margin:6px 0 8px;padding:9px 12px;
+  border:2px dashed var(--ans);border-radius:8px;background:#fff5f5;color:#5f1115;
+}
+.show-ans .teacher-box{display:block}
+.oral-q{margin:6px 0 3px;font-weight:700}
+.show-ans .ans-opt{outline:2px solid var(--ans);background:#fff0f0;font-weight:800;color:var(--ans)}
+
+.page-break{page-break-before:always;break-before:page;margin-top:16px;padding-top:4px}
+.footer-note{
+  margin-top:12px;padding-top:6px;border-top:1px solid #b9bcc6;
+  display:flex;justify-content:space-between;color:var(--muted);font-size:16px;
+}
+[contenteditable="true"]{outline:2px dashed #563eb1;outline-offset:4px}
+
+@media(max-width:760px){
+  .sheet{padding:15px}
+  .flag-grid{grid-template-columns:repeat(2,1fr)}
+  .two-col,.reading-grid{grid-template-columns:1fr}
+}
+@media print{
+  @page{size:A4;margin:9.5mm 11mm}
+  body{background:#fff}
+  .toolbar{display:none!important}
+  .sheet{box-shadow:none;margin:0;padding:0;width:100%}
+  .step-head,.reading-grid,.passport-write,.flag-grid,.tbl,.match-tbl,.oral-tbl{break-inside:avoid}
+}
+</style>
+</head>
+<body class="bilingual">
+
+<div class="toolbar" role="region" aria-label="Controlos da ficha">
+  <div class="toolbar-left">
+    <a class="toolbar-badge" href="../">← Web App</a>
+    <span>Ficha de Revisão · 3 Aulas (M1 U1–U6) <span class="zh">（三節課同步複習工作紙：1 頁 = 1 節課）</span></span>
+  </div>
+  <div class="toolbar-btns">
+    <button class="tbtn" id="btnZh" aria-pressed="true">中文字幕 ✓</button>
+    <button class="tbtn" id="btnAns" aria-pressed="false">🔑 Mostrar Soluções &amp; Guião Oral</button>
+    <button class="tbtn" id="btnEdit" aria-pressed="false">✏️ Editar Texto</button>
+    <button class="tbtn print" id="btnPrint">🖨️ Imprimir / PDF</button>
+  </div>
+</div>
+
+<main class="sheet" id="editableSheet">
+  <!-- ================= PÁGINA 1: AULA 1 (AMANHÃ) ================= -->
+  <table class="hdr-tbl">
+    <tr>
+      <td style="width:27%"><b>班別 Ano / Turma:</b> SG1 ____<br><b>學號 N.º:</b> ______</td>
+      <td class="hdr-center" rowspan="2">
+        <div>中葡職業技術學校 · ESCOLA LUSO-CHINESA TÉCNICO-PROFISSIONAL</div>
+        <div class="hdr-title">FICHA DE REVISÃO — MÓDULO 1 (UNIDADES 1–6)</div>
+        <div class="zh zh-block">葡語第一冊（第 1–6 課）測驗前複習工作紙</div>
+      </td>
+      <td style="width:25%"><b>日期 Data:</b><br>___ / 12 / 2026</td>
+    </tr>
+    <tr>
+      <td><b>姓名 Nome:</b> _______________</td>
+      <td><b>Língua Portuguesa</b></td>
+    </tr>
+  </table>
+
+  <div class="web-banner">
+    <span>🌐 <b>Revisão interativa <span class="zh">課堂互動網頁</span>:</b> <code>https://jinnamcyber.github.io/SG1-u4-6/</code></span>
+    <span class="zh">1 頁 = 1 節課（共 3 節）</span>
+  </div>
+
+  <div class="step-head step-1">
+    <span>AULA 1 · Unidades 1–3: Nome, Idade e Estado Civil <span class="zh">（第 1 節：配合網頁「Consulta · Passaporte · Aula 1」）</span></span>
+    <span class="step-tag">Página 1 / 3</span>
+  </div>
+
+  <h3>I. Preencha o quadro com os seguintes verbos no Presente do Indicativo. <span class="zh">填寫動詞現在式變化表。</span></h3>
+  <table class="tbl">
+    <thead>
+      <tr>
+        <th>Sujeito</th>
+        <th>ter <span class="zh">（有／歲數）</span></th>
+        <th>chamar-se <span class="zh">（名叫）</span></th>
+        <th>ser <span class="zh">（是）</span></th>
+        <th>falar <span class="zh">（說）</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="subj">Eu</td>
+        <td><span class="ans">tenho</span></td>
+        <td class="given">chamo-me</td>
+        <td><span class="ans">sou</span></td>
+        <td><span class="ans">falo</span></td>
+      </tr>
+      <tr>
+        <td class="subj">Tu</td>
+        <td class="given">tens</td>
+        <td><span class="ans">chamas-te</span></td>
+        <td><span class="ans">és</span></td>
+        <td><span class="ans">falas</span></td>
+      </tr>
+      <tr>
+        <td class="subj">Você / Ele / Ela</td>
+        <td><span class="ans">tem</span></td>
+        <td><span class="ans">chama-se</span></td>
+        <td class="given">é</td>
+        <td><span class="ans">fala</span></td>
+      </tr>
+      <tr>
+        <td class="subj">Nós</td>
+        <td><span class="ans">temos</span></td>
+        <td><span class="ans">chamamo-nos</span></td>
+        <td><span class="ans">somos</span></td>
+        <td class="given">falamos</td>
+      </tr>
+      <tr>
+        <td class="subj">Vocês / Eles / Elas</td>
+        <td><span class="ans">têm</span></td>
+        <td><span class="ans">chamam-se</span></td>
+        <td><span class="ans">são</span></td>
+        <td><span class="ans">falam</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>II. Complete as frases com os verbos no Presente do Indicativo. <span class="zh">用括號內動詞的現在式填空。</span></h3>
+  <ol class="item-list two-col">
+    <li>O Tomás <span class="blank"><span class="ans">fala</span></span> (falar) cantonês e um pouco de inglês.</li>
+    <li>A Mariana <span class="blank"><span class="ans">tem</span></span> (ter) dezanove anos.</li>
+    <li>Elas <span class="blank"><span class="ans">são</span></span> (ser) solteiras.</li>
+    <li>Eu <span class="blank sm"><span class="ans">sou</span></span> (ser) o Leo e ela <span class="blank sm"><span class="ans">é</span></span> (ser) a Mei.</li>
+    <li>Quantos anos é que vocês <span class="blank"><span class="ans">têm</span></span> (ter)?</li>
+    <li>A Sofia <span class="blank"><span class="ans">está</span></span> (estar) a estudar na escola.</li>
+    <li>Nós <span class="blank"><span class="ans">chamamo-nos</span></span> (chamar-se) Rui e Cláudia.</li>
+    <li>Nós <span class="blank"><span class="ans">falamos</span></span> (falar) português na aula.</li>
+  </ol>
+
+  <h3>III. Escreva os números por extenso e complete o estado civil. <span class="zh">用葡文寫出數字，並填寫婚姻狀況。</span></h3>
+  <ol class="item-list two-col">
+    <li>Tenho <span class="blank"><span class="ans">catorze</span></span> (14) anos.</li>
+    <li>Ela tem <span class="blank"><span class="ans">quinze</span></span> (15) anos.</li>
+    <li>Tu tens <span class="blank"><span class="ans">dezasseis</span></span> (16) anos.</li>
+    <li>Ele tem <span class="blank"><span class="ans">vinte</span></span> (20) anos.</li>
+    <li>O Pedro não é casado; ele é <span class="blank"><span class="ans">solteiro</span></span>.</li>
+    <li>O Luís é divorciado e a Maria também é <span class="blank"><span class="ans">divorciada</span></span>.</li>
+  </ol>
+
+  <h3>IV. O meu Passaporte M1 (Unidades 1–6). <span class="zh">配合網頁「Passaporte M1」，寫出你自己的完整自我介紹。</span></h3>
+  <div class="passport-write">
+    <p>
+      Olá! Chamo-me <span class="blank lg"><span class="ans">Inês (nome)</span></span>, tenho <span class="blank sm"><span class="ans">quinze</span></span> anos e sou <span class="blank"><span class="ans">solteira</span></span> <span class="zh">(estado civil)</span>.<br>
+      Sou <span class="blank"><span class="ans">chinesa</span></span> <span class="zh">(nacionalidade)</span>,
+      sou <span class="blank lg"><span class="ans">de Macau</span></span> <span class="zh">(de/do/da + lugar)</span>
+      e falo <span class="blank"><span class="ans">cantonês</span></span> e um pouco de <span class="blank"><span class="ans">português</span></span>.
+    </p>
+  </div>
+
+  <div class="footer-note">
+    <span>Fim da Aula 1 → Jogo rápido em turma («Aula 1 · Unidades 1–3»)</span>
+    <span>Página 1 / 3</span>
+  </div>
+
+  <!-- ================= PÁGINA 2: AULA 2 ================= -->
+  <div class="page-break"></div>
+
+  <div class="step-head step-2">
+    <span>AULA 2 · Unidades 4–6: Nacionalidade, Naturalidade e Línguas <span class="zh">（第 2 節：配合網頁「Aula 2 · BD U4–U6」）</span></span>
+    <span class="step-tag">Página 2 / 3</span>
+  </div>
+
+  <h3>V. Complete com o nome do país (atenção ao artigo: O / A / Os ou sem artigo). <span class="zh">根據國旗填寫國名（留意冠詞）。</span></h3>
+  <div class="word-bank">
+    <span>A China</span><span>Portugal</span><span>O Brasil</span><span>A França</span><span>O Japão</span><span>Os Estados Unidos da América</span>
+  </div>
+  <div class="flag-grid">
+    <div class="flag-cell">
+      <svg class="flag-svg" viewBox="0 0 30 20" aria-label="Bandeira 1"><rect width="30" height="20" fill="#de2910"/><polygon points="6,3.2 7.1,6.5 10.5,6.5 7.7,8.5 8.8,11.8 6,9.8 3.2,11.8 4.3,8.5 1.5,6.5 4.9,6.5" fill="#ffde00"/><circle cx="12.5" cy="3.5" r="1" fill="#ffde00"/><circle cx="14.2" cy="6" r="1" fill="#ffde00"/><circle cx="14.2" cy="9" r="1" fill="#ffde00"/><circle cx="12.5" cy="11.5" r="1" fill="#ffde00"/></svg>
+      <div>1.</div><div class="flag-line"><span class="ans">A China</span></div>
+    </div>
+    <div class="flag-cell">
+      <svg class="flag-svg" viewBox="0 0 30 20" aria-label="Bandeira 2"><rect width="30" height="20" fill="#009c3b"/><polygon points="15,2.5 27,10 15,17.5 3,10" fill="#ffdf00"/><circle cx="15" cy="10" r="4" fill="#002776"/></svg>
+      <div>2.</div><div class="flag-line"><span class="ans">O Brasil</span></div>
+    </div>
+    <div class="flag-cell">
+      <svg class="flag-svg" viewBox="0 0 30 20" aria-label="Bandeira 3"><rect width="30" height="20" fill="#d72828"/><rect width="12" height="20" fill="#006633"/><circle cx="12" cy="10" r="4.2" fill="#ffdd40"/></svg>
+      <div>3.</div><div class="flag-line"><span class="ans">Portugal</span></div>
+    </div>
+    <div class="flag-cell">
+      <svg class="flag-svg" viewBox="0 0 30 20" aria-label="Bandeira 4"><rect width="30" height="20" fill="#b22234"/><path stroke="#fff" stroke-width="2.2" d="M0 3.5h30M0 8h30M0 12.5h30M0 17h30"/><rect width="13" height="10.5" fill="#3c3b6e"/></svg>
+      <div>4.</div><div class="flag-line"><span class="ans">Os Estados Unidos da América</span></div>
+    </div>
+    <div class="flag-cell">
+      <svg class="flag-svg" viewBox="0 0 30 20" aria-label="Bandeira 5"><rect width="10" height="20" fill="#002654"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ed2939"/></svg>
+      <div>5.</div><div class="flag-line"><span class="ans">A França</span></div>
+    </div>
+    <div class="flag-cell">
+      <svg class="flag-svg" viewBox="0 0 30 20" aria-label="Bandeira 6"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="5.5" fill="#bc002d"/></svg>
+      <div>6.</div><div class="flag-line"><span class="ans">O Japão</span></div>
+    </div>
+  </div>
+
+  <h3>VI. Escreva as frases seguintes no <u>feminino</u> (atenção ao singular e ao plural). <span class="zh">把整句改寫為陰性形式。</span></h3>
+  <ol class="item-list">
+    <li>Ele é francês.<div class="line-write"><span class="ans">Ela é francesa.</span></div></li>
+    <li>Eles são tailandeses.<div class="line-write"><span class="ans">Elas são tailandesas.</span></div></li>
+    <li>Ele é coreano.<div class="line-write"><span class="ans">Ela é coreana.</span></div></li>
+    <li>Eles são australianos.<div class="line-write"><span class="ans">Elas são australianas.</span></div></li>
+  </ol>
+
+  <h3>VII. Complete as frases com <u>de</u>, <u>do</u>, <u>da</u>, <u>dos</u> ou <u>das</u>. <span class="zh">填入正確的介詞或縮合形式。</span></h3>
+  <ol class="item-list two-col">
+    <li>A Weng é <span class="blank sm"><span class="ans">da</span></span> China.</li>
+    <li>O Lucas é <span class="blank sm"><span class="ans">do</span></span> Brasil.</li>
+    <li>Nós somos <span class="blank sm"><span class="ans">dos</span></span> Estados Unidos da América.</li>
+    <li>A Sakura é <span class="blank sm"><span class="ans">do</span></span> Japão.</li>
+    <li>Os meus colegas são <span class="blank sm"><span class="ans">das</span></span> Filipinas.</li>
+    <li>A Teresa é <span class="blank sm"><span class="ans">de</span></span> Portugal, <span class="blank sm"><span class="ans">do</span></span> Porto.</li>
+  </ol>
+
+  <div class="footer-note">
+    <span>Fim da Aula 2 → Jogo rápido em turma («Aula 2 · Banda desenhada U4–U6»)</span>
+    <span>Página 2 / 3</span>
+  </div>
+
+  <!-- ================= PÁGINA 3: AULA 3 (SIMULAÇÃO DO TESTE) ================= -->
+  <div class="page-break"></div>
+
+  <div class="step-head step-3">
+    <span>AULA 3 · Simulação Global U1–U6: Perguntas, Leitura e Oral <span class="zh">（第 3 節：配合網頁「Aula 3 · Simulação」）</span></span>
+    <span class="step-tag">Página 3 / 3</span>
+  </div>
+
+  <h3>VIII. Complete com os interrogativos e faça a correspondência. <span class="zh">填入疑問詞並完成問答配對。</span></h3>
+  <div class="word-bank">
+    <span>Que</span><span>Qual</span><span>Quantos</span><span>Quem</span><span>Como</span><span>De onde</span>
+  </div>
+  <ol class="item-list two-col">
+    <li><span class="blank"><span class="ans">Como</span></span> é que ela se chama? — Chama-se Beatriz.</li>
+    <li><span class="blank"><span class="ans">De onde</span></span> são a Emi e a Yui? — Elas são de Tóquio.</li>
+    <li><span class="blank"><span class="ans">Quantos</span></span> anos tens? — Tenho quinze anos.</li>
+    <li><span class="blank"><span class="ans">Que</span></span> línguas falas? — Falo cantonês e inglês.</li>
+    <li><span class="blank"><span class="ans">Qual</span></span> é a tua nacionalidade? — Sou portuguesa.</li>
+    <li><span class="blank"><span class="ans">Quem</span></span> é ele? — Ele é o Tiago.</li>
+  </ol>
+
+  <table class="match-tbl">
+    <tr><td>1. Quantos anos tem ele?</td><td>a. Sou japonesa.</td></tr>
+    <tr><td>2. Tu és casado?</td><td>b. Falo português e um pouco de mandarim.</td></tr>
+    <tr><td>3. Qual é a sua nacionalidade?</td><td>c. Não, sou solteiro.</td></tr>
+    <tr><td>4. Que línguas falas?</td><td>d. Tem dezassete anos.</td></tr>
+  </table>
+  <table class="ans-grid">
+    <tr><th>1</th><th>2</th><th>3</th><th>4</th></tr>
+    <tr>
+      <td><span class="ans">d</span></td>
+      <td><span class="ans">c</span></td>
+      <td><span class="ans">a</span></td>
+      <td><span class="ans">b</span></td>
+    </tr>
+  </table>
+
+  <h3>IX. Leia o texto com atenção e responda às perguntas de <u>forma completa</u>. <span class="zh">細讀短文，以完整句子作答。</span></h3>
+  <div class="reading-grid">
+    <div class="reading-text">
+      Esta é a <b>Sofia Marques</b>. Ela tem vinte e seis anos, é professora de música e é portuguesa, do Porto.<br><br>
+      É casada, mas o marido não é português. Ele é japonês, de Tóquio, mas fala português muito bem e um pouco de cantonês.
+    </div>
+    <div class="reading-qs">
+      <ol>
+        <li>Quem é ela?<div class="line-write"><span class="ans">Ela é a Sofia Marques.</span></div></li>
+        <li>Qual é a nacionalidade da Sofia?<div class="line-write"><span class="ans">A Sofia é portuguesa. / Ela é portuguesa.</span></div></li>
+        <li>A Sofia é casada?<div class="line-write"><span class="ans">Sim, a Sofia é casada. / Sim, ela é casada.</span></div></li>
+        <li>O marido da Sofia também é português?<div class="line-write"><span class="ans">Não, o marido da Sofia não é português. Ele é japonês.</span></div></li>
+        <li>Que línguas fala o marido da Sofia?<div class="line-write"><span class="ans">Ele fala japonês, português (muito bem) e um pouco de cantonês.</span></div></li>
+      </ol>
+    </div>
+  </div>
+
+  <h3>X. Ouça o texto e rodeie a opção correta. <span class="zh">聆聽短文，圈出正確選項。</span></h3>
+  <div class="teacher-box">
+    <b>🎙️ Guião do Professor (ler 2 vezes):</b> «Olá! Eu chamo-me <b>Duarte Silva</b>. Sou <b>chinês</b>, sou de <b>Macau</b> e tenho <b>trinta e seis</b> anos. Sou <b>solteiro</b>. Falo cantonês, <b>inglês</b> e um pouco de japonês.»
+    <button type="button" id="btnReadOral" style="margin-left:8px;padding:3px 10px;border:1.5px solid #5f1115;border-radius:6px;background:#fff">🔊 Ouvir (pt-PT)</button>
+  </div>
+  <div class="oral-q">1. Ele é o __________.</div>
+  <table class="oral-tbl"><tr><td class="ans-opt">a. Duarte Silva.</td><td>b. Bruno Silva.</td><td>c. Diogo Silva.</td></tr></table>
+  <div class="oral-q">2. Ele é __________.</div>
+  <table class="oral-tbl"><tr><td>a. francês.</td><td class="ans-opt">b. chinês.</td><td>c. português.</td></tr></table>
+  <div class="oral-q">3. Ele é de __________.</div>
+  <table class="oral-tbl"><tr><td>a. Lisboa.</td><td>b. Pequim.</td><td class="ans-opt">c. Macau.</td></tr></table>
+  <div class="oral-q">4. Ele tem __________ anos.</div>
+  <table class="oral-tbl"><tr><td>a. 35.</td><td class="ans-opt">b. 36.</td><td>c. 37.</td></tr></table>
+  <div class="oral-q">5. Ele é __________.</div>
+  <table class="oral-tbl"><tr><td>a. casado.</td><td class="ans-opt">b. solteiro.</td><td>c. divorciado.</td></tr></table>
+  <div class="oral-q">6. Ele fala cantonês, __________ e um pouco de japonês.</div>
+  <table class="oral-tbl"><tr><td class="ans-opt">a. inglês.</td><td>b. alemão.</td><td>c. coreano.</td></tr></table>
+
+  <div class="footer-note">
+    <span>Fim da Aula 3 → Maratona em turma: https://jinnamcyber.github.io/SG1-u4-6/turma/</span>
+    <span>Página 3 / 3</span>
+  </div>
+</main>
+
+<script>
+'use strict';
+const btnZh=document.getElementById('btnZh');
+const btnAns=document.getElementById('btnAns');
+const btnEdit=document.getElementById('btnEdit');
+const btnPrint=document.getElementById('btnPrint');
+const btnReadOral=document.getElementById('btnReadOral');
+const sheet=document.getElementById('editableSheet');
+
+btnZh.addEventListener('click',()=>{
+  const on=document.body.classList.toggle('bilingual');
+  btnZh.setAttribute('aria-pressed',on);
+  btnZh.textContent=on?'中文字幕 ✓':'中文字幕';
+});
+btnAns.addEventListener('click',()=>{
+  const on=document.body.classList.toggle('show-ans');
+  btnAns.setAttribute('aria-pressed',on);
+  btnAns.textContent=on?'🔑 Ocultar Soluções':'🔑 Mostrar Soluções & Guião Oral';
+});
+btnEdit.addEventListener('click',()=>{
+  const on=sheet.getAttribute('contenteditable')!=='true';
+  sheet.setAttribute('contenteditable',on);
+  btnEdit.setAttribute('aria-pressed',on);
+  btnEdit.textContent=on?'✏️ A Editar ✓':'✏️ Editar Texto';
+});
+btnPrint.addEventListener('click',()=>window.print());
+btnReadOral?.addEventListener('click',()=>{
+  if(!('speechSynthesis' in window))return;
+  window.speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance('Olá! Eu chamo-me Duarte Silva. Sou chinês, sou de Macau e tenho trinta e seis anos. Sou solteiro. Falo cantonês, inglês e um pouco de japonês.');
+  u.lang='pt-PT';u.rate=.9;
+  const vs=window.speechSynthesis.getVoices();
+  const pt=vs.find(v=>/pt[-_]PT/i.test(v.lang))||vs.find(v=>/^pt/i.test(v.lang));
+  if(pt)u.voice=pt;
+  window.speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>
