@@ -61,22 +61,46 @@ h2,h3{font-family:"Avenir Next",Arial,sans-serif;font-weight:700;letter-spacing:
 .pill.streak{background:#ffd7a8}
 .progress{border:2px solid var(--ink);height:12px;border-radius:999px;background:#fff}
 .progress i{background:linear-gradient(90deg,#563eb1,#ff7a6b,#ffdd61);transition:width .28s ease}
-/* Interactive Passport / ID Card Builder */
-.passport-box{margin-top:26px;border:2px solid var(--ink);border-radius:16px;box-shadow:4px 5px 0 var(--ink);background:#fffdf6;padding:clamp(16px,2.8vw,28px)}
-.passport-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:start;margin-top:14px}
-.pick-group{margin-bottom:12px}
-.pick-label{display:block;font-weight:750;margin-bottom:6px;font-size:16px}
-.pill-row{display:flex;gap:7px;flex-wrap:wrap}
-.pick-pill{border:2px solid var(--ink);border-radius:999px;background:#fff;padding:6px 13px;font-size:16px;font-weight:600}
+/* Interactive Passport / ID Card Builder (Big Spread) */
+.passport-box{margin-top:28px;border:2px solid var(--ink);border-radius:18px;box-shadow:5px 6px 0 var(--ink);background:#fffdf6;padding:clamp(18px,3vw,32px)}
+.passport-box h3{font-size:clamp(26px,2.6vw,34px)}
+.passport-grid{display:grid;grid-template-columns:.92fr 1.28fr;gap:24px;align-items:stretch;margin-top:16px}
+.pick-stack{display:flex;flex-direction:column;gap:12px;justify-content:space-between}
+.pick-group{border:2px solid var(--ink);border-radius:13px;padding:12px 14px;background:#fff}
+.pick-group.g-u4{background:#f1fbe4}
+.pick-group.g-u5{background:#eaf9f9}
+.pick-group.g-u6{background:#fff0f5}
+.pick-label{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:800;margin-bottom:8px;font-size:16px}
+.pick-hint{font-weight:600;color:var(--muted);font-size:16px}
+.pill-row{display:flex;gap:8px;flex-wrap:wrap}
+.pick-pill{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--ink);border-radius:999px;background:#fff;padding:7px 13px;font-size:16px;font-weight:650}
+.pick-pill .zh{display:none}
+.bilingual .pick-pill .zh{display:inline;font-weight:500;color:inherit}
 .pick-pill[aria-pressed=true]{background:var(--yellow);box-shadow:2px 2px 0 var(--ink);transform:translate(-1px,-1px)}
-.id-card{border:2px solid var(--ink);border-radius:15px;box-shadow:4px 4px 0 var(--ink);background:linear-gradient(160deg,#563eb1 0%,#3c2785 100%);color:#fffaf0;padding:18px;position:relative;overflow:hidden}
-.id-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:2px dashed rgba(255,221,97,.55);padding-bottom:10px;margin-bottom:12px}
-.id-card-head svg{width:58px;height:54px;flex:none}
-.id-badge{display:inline-block;background:var(--yellow);color:var(--ink);border:2px solid var(--ink);padding:2px 9px;border-radius:6px;font:700 16px "Courier New",monospace}
-.id-speech{background:#fffdf6;color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:13px 15px;font:italic 20px/1.4 Georgia,serif}
-.id-speech .zh{font-style:normal;font-size:16px;margin-top:6px;color:#463d5c}
-.id-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.id-chip{background:rgba(255,255,255,.16);border:1.5px solid rgba(255,244,206,.6);border-radius:8px;padding:4px 10px;font-size:16px}
+.pick-pill.pouco[aria-pressed=true]{background:#c9f2d8}
+.flag-ico{width:22px;height:15px;border:1.5px solid var(--ink);border-radius:3px;flex:none;display:inline-block}
+.id-card{border:3px solid var(--ink);border-radius:20px;box-shadow:6px 7px 0 var(--ink);background:linear-gradient(155deg,#4f35a8 0%,#2d1b69 100%);color:#fffaf0;padding:clamp(16px,2.2vw,24px);display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.id-cover-top{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#ffe680;font:800 16px/1.2 "Courier New",monospace;letter-spacing:.08em}
+.id-cover-flag{width:46px;height:31px;border:2px solid #ffe680;border-radius:5px;box-shadow:2px 2px 0 rgba(0,0,0,.35);flex:none}
+.id-page{background:#fffdf6;background-image:repeating-linear-gradient(0deg,transparent,transparent 25px,#ebe3cf66 26px);color:var(--ink);border:2px solid var(--ink);border-radius:14px;padding:clamp(16px,2.2vw,24px);display:flex;flex-direction:column;gap:14px;flex:1;position:relative}
+.id-bio{display:grid;grid-template-columns:96px 1fr auto;gap:14px;align-items:center;border-bottom:2px dashed #cfc5ad;padding-bottom:14px}
+.id-photo{width:96px;height:92px;border:2px solid var(--ink);border-radius:12px;background:radial-gradient(circle at 50% 35%,#fff4c2,#ffd670);box-shadow:3px 3px 0 var(--ink);display:grid;place-items:center;position:relative;overflow:hidden}
+.id-photo svg{width:84px;height:78px}
+.id-gender-tag{position:absolute;bottom:3px;right:4px;background:#fff;border:1.5px solid var(--ink);border-radius:6px;padding:0 6px;font-weight:800;font-size:16px;line-height:1.25}
+.id-name-lbl{font:800 16px/1.2 "Courier New",monospace;color:#5a4d78;letter-spacing:.05em;display:block;margin-bottom:5px}
+.id-name-in{width:100%;max-width:240px;font:800 22px/1.2 "Avenir Next",Arial,sans-serif;color:var(--ink);background:#fff9e4;border:2px solid var(--ink);border-radius:9px;padding:6px 10px}
+.id-stamp{border:2.5px double #b6364f;color:#b6364f;border-radius:9px;padding:5px 10px;font:800 16px/1.15 "Courier New",monospace;text-align:center;transform:rotate(-8deg);background:rgba(255,245,246,.88);user-select:none}
+.id-fields{display:grid;gap:10px}
+.id-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 14px;border:2px solid var(--ink);border-radius:11px;background:#fff}
+.id-row.r-u4{border-left:8px solid var(--green)}
+.id-row.r-u5{border-left:8px solid var(--sky)}
+.id-row.r-u6{border-left:8px solid var(--pink)}
+.id-key{font:800 16px/1.2 "Courier New",monospace;color:#52466e;letter-spacing:.04em}
+.id-val{font:800 clamp(20px,2vw,24px)/1.25 "Avenir Next",Arial,sans-serif;color:var(--ink)}
+.id-val mark{background:var(--yellow);padding:1px 6px;border-radius:6px;border:1.5px solid var(--ink)}
+.id-rule{font-size:16px;font-weight:650;color:#4f4369;background:#f4efe0;padding:2px 9px;border-radius:999px;border:1.5px solid #bfb59e}
+.id-speech{background:#fff8dc;color:var(--ink);border:2.5px solid var(--ink);box-shadow:4px 4px 0 rgba(0,0,0,.28);border-radius:14px;padding:15px 18px;font:italic 700 clamp(21px,2.1vw,25px)/1.38 Georgia,serif}
+.id-speech .zh{font:500 17px/1.45 system-ui,sans-serif;margin-top:6px;color:#43385c}
 /* Interactive Grammar Lab in Consulta Ref */
 .mini-lab{margin:18px 0;padding:16px;border:2px solid var(--ink);border-radius:13px;background:#fff7dc;box-shadow:3px 3px 0 var(--ink)}
 .lab-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
@@ -86,7 +110,8 @@ h2,h3{font-family:"Avenir Next",Arial,sans-serif;font-weight:700;letter-spacing:
 .lab-result mark{background:var(--yellow);color:var(--ink);padding:1px 5px;border-radius:5px;font-weight:750}
 .copy-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
 .copy-note{font-size:16px;color:#2b6b2f;font-weight:650}
-@media(max-width:760px){.passport-grid{grid-template-columns:1fr}.comic-bubble:before{display:none}}
+@media(max-width:920px){.passport-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.comic-bubble:before{display:none}.id-bio{grid-template-columns:80px 1fr}.id-stamp{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style></head>
 <body class="bilingual"><svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -478,64 +503,110 @@ const nataHeroEl=document.getElementById('nataHero');
 nataHeroEl.addEventListener('click',pokeNata);
 nataHeroEl.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pokeNata()}});
 
-/* Interactive Passport / ID Card Builder (M1 U4-U6) */
+/* Interactive Passport / ID Card Builder (M1 U4-U6, Big Visual Spread) */
+const flagSvg={
+  pt:'<rect width="30" height="20" fill="#d72828"/><rect width="12" height="20" fill="#006633"/><circle cx="12" cy="10" r="4.2" fill="#ffdd40"/>',
+  cn:'<rect width="30" height="20" fill="#de2910"/><polygon points="6,3.2 7.1,6.5 10.5,6.5 7.7,8.5 8.8,11.8 6,9.8 3.2,11.8 4.3,8.5 1.5,6.5 4.9,6.5" fill="#ffde00"/><circle cx="12.5" cy="3.5" r="1" fill="#ffde00"/><circle cx="14.2" cy="6" r="1" fill="#ffde00"/><circle cx="14.2" cy="9" r="1" fill="#ffde00"/><circle cx="12.5" cy="11.5" r="1" fill="#ffde00"/>',
+  jp:'<rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="5.5" fill="#bc002d"/>',
+  fr:'<rect width="10" height="20" fill="#002654"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ed2939"/>',
+  br:'<rect width="30" height="20" fill="#009c3b"/><polygon points="15,2.5 27,10 15,17.5 3,10" fill="#ffdf00"/><circle cx="15" cy="10" r="4" fill="#002776"/>',
+  us:'<rect width="30" height="20" fill="#b22234"/><path stroke="#fff" stroke-width="2.2" d="M0 3.5h30M0 8h30M0 12.5h30M0 17h30"/><rect width="13" height="10.5" fill="#3c3b6e"/>',
+  au:'<rect width="30" height="20" fill="#00247d"/><path stroke="#fff" stroke-width="2.2" d="M0 0l13 9.5M13 0L0 9.5M6.5 0v10M0 4.8h13"/><path stroke="#cf142b" stroke-width="1.2" d="M6.5 0v10M0 4.8h13"/><circle cx="6.5" cy="15" r="2" fill="#fff"/><circle cx="22" cy="6" r="1.4" fill="#fff"/><circle cx="25" cy="11" r="1.4" fill="#fff"/><circle cx="21" cy="15" r="1.4" fill="#fff"/>'
+};
+function flagIcon(code,cls='flag-ico'){return '<svg class="'+cls+'" viewBox="0 0 30 20" aria-hidden="true">'+flagSvg[code]+'</svg>'}
 const idNats=[
-  {m:'chinês',f:'chinesa',zh:'中國人'},
-  {m:'português',f:'portuguesa',zh:'葡萄牙人'},
-  {m:'japonês',f:'japonesa',zh:'日本人'},
-  {m:'francês',f:'francesa',zh:'法國人'},
-  {m:'coreano',f:'coreana',zh:'韓國人'},
-  {m:'australiano',f:'australiana',zh:'澳洲人'}
+  {code:'cn',country:'A China',m:'chinês',f:'chinesa',zh:'中國人'},
+  {code:'pt',country:'Portugal',m:'português',f:'portuguesa',zh:'葡萄牙人'},
+  {code:'jp',country:'O Japão',m:'japonês',f:'japonesa',zh:'日本人'},
+  {code:'fr',country:'A França',m:'francês',f:'francesa',zh:'法國人'},
+  {code:'br',country:'O Brasil',m:'brasileiro',f:'brasileira',zh:'巴西人'},
+  {code:'us',country:'Os EUA',m:'americano',f:'americana',zh:'美國人'},
+  {code:'au',country:'A Austrália',m:'australiano',f:'australiana',zh:'澳洲人'}
 ];
 const idPlaces=[
-  {prep:'de',place:'Macau',art:'sem artigo',zh:'澳門'},
-  {prep:'de',place:'Portugal',art:'sem artigo',zh:'葡萄牙'},
-  {prep:'do',place:'Porto',art:'o Porto',zh:'波爾圖'},
-  {prep:'da',place:'China',art:'a China',zh:'中國'},
-  {prep:'do',place:'Japão',art:'o Japão',zh:'日本'},
-  {prep:'da',place:'Austrália',art:'a Austrália',zh:'澳洲'},
-  {prep:'dos',place:'Estados Unidos',art:'os Estados Unidos',zh:'美國'},
-  {prep:'das',place:'Filipinas',art:'as Filipinas',zh:'菲律賓'}
+  {prep:'de',place:'Macau',rule:'sem artigo → de',stamp:'MACAU',zh:'澳門'},
+  {prep:'de',place:'Portugal',rule:'sem artigo → de',stamp:'PORTUGAL',zh:'葡萄牙'},
+  {prep:'do',place:'Porto',rule:'de + o → do',stamp:'PORTO',zh:'波爾圖'},
+  {prep:'da',place:'China',rule:'de + a → da',stamp:'CHINA',zh:'中國'},
+  {prep:'do',place:'Japão',rule:'de + o → do',stamp:'JAPÃO',zh:'日本'},
+  {prep:'do',place:'Brasil',rule:'de + o → do',stamp:'BRASIL',zh:'巴西'},
+  {prep:'da',place:'Austrália',rule:'de + a → da',stamp:'AUSTRÁLIA',zh:'澳洲'},
+  {prep:'dos',place:'Estados Unidos',rule:'de + os → dos',stamp:'EUA',zh:'美國'},
+  {prep:'das',place:'Filipinas',rule:'de + as → das',stamp:'FILIPINAS',zh:'菲律賓'}
 ];
 const idLangs=[
   {pt:'cantonês',zh:'粵語'},
   {pt:'mandarim',zh:'普通話'},
   {pt:'inglês',zh:'英語'},
   {pt:'português',zh:'葡語'},
-  {pt:'japonês',zh:'日語'}
+  {pt:'japonês',zh:'日語'},
+  {pt:'francês',zh:'法語'}
 ];
-const idState={gender:'f',nat:0,place:0,langs:[0,3],pouco:true};
-function renderPassport(){
+const idNames=['Nata','Inês','Lap','Sakura','Teresa','Afonso','Weng'];
+// langs map: index -> 1 (falo) or 2 (um pouco de)
+const idState={name:'Nata',gender:'f',nat:0,place:0,langs:[[0,1],[3,2]]};
+function buildIdTexts(){
   const natObj=idNats[idState.nat], plObj=idPlaces[idState.place];
   const natWord=idState.gender==='f'?natObj.f:natObj.m;
-  const chosen=idState.langs.length?idState.langs:[0];
-  const ptLangs=chosen.map((i,idx)=>{const w=idLangs[i].pt;return idState.pouco&&idx===chosen.length-1?'um pouco de '+w:w});
-  const zhLangs=chosen.map((i,idx)=>{const w=idLangs[i].zh;return idState.pouco&&idx===chosen.length-1?'一點'+w:w});
-  const langPt=ptLangs.length>1?ptLangs.slice(0,-1).join(', ')+' e '+ptLangs[ptLangs.length-1]:ptLangs[0];
-  const langZh=zhLangs.join('、');
-  const sentence='Olá! Sou '+natWord+', sou '+plObj.prep+' '+plObj.place+' e falo '+langPt+'.';
-  const sentenceZh='你好！我是'+natObj.zh+'，我來自'+plObj.zh+'，我會說'+langZh+'。';
-  return '<section class="passport-box" aria-label="Cartão de apresentação"><div class="headrow"><h3>Cria o teu cartão '+zh('製作你的葡語名片')+'</h3><button class="lightbtn" data-action="id-random">🎲 Surpresa '+zh('隨機角色')+'</button></div>'+
-    '<p class="small">Combina nacionalidade, naturalidade e línguas e vê a frase mudar na hora. '+zh('點選國籍、出生地與語言，即時觀察陰陽性與 de/do/da 變化。')+'</p>'+
-    '<div class="passport-grid"><div>'+
-      '<div class="pick-group"><span class="pick-label">1. Género '+zh('性別（影響國籍詞尾）')+'</span><div class="pill-row">'+
-        '<button class="pick-pill" data-id-gender="m" aria-pressed="'+(idState.gender==='m')+'">Masculino · 陽性</button>'+
-        '<button class="pick-pill" data-id-gender="f" aria-pressed="'+(idState.gender==='f')+'">Feminino · 陰性</button>'+
+  const active=idState.langs.length?idState.langs:[[0,1]];
+  const ptList=active.map(([i,lvl])=>(lvl===2?'um pouco de ':'')+idLangs[i].pt);
+  const zhList=active.map(([i,lvl])=>(lvl===2?'一點':'')+idLangs[i].zh);
+  const langPt=ptList.length>1?ptList.slice(0,-1).join(', ')+' e '+ptList[ptList.length-1]:ptList[0];
+  const langZh=zhList.join('、');
+  const cleanName=idState.name.trim();
+  const introPt=cleanName?'Chamo-me '+cleanName+'. ':'';
+  const introZh=cleanName?'我叫 '+cleanName+'。':'';
+  return {
+    natObj,plObj,natWord,langPt,
+    sentence:'Olá! '+introPt+'Sou '+natWord+', sou '+plObj.prep+' '+plObj.place+' e falo '+langPt+'.',
+    sentenceZh:'你好！'+introZh+'我是'+natObj.zh+'，我來自'+plObj.zh+'，我會說'+langZh+'。'
+  };
+}
+function speakPassport(){
+  if(!('speechSynthesis' in window)){sfx('tap');return}
+  stopAudio();window.speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(buildIdTexts().sentence);
+  u.lang='pt-PT';u.rate=.94;
+  const vs=window.speechSynthesis.getVoices();
+  const ptVoice=vs.find(v=>/pt[-_]PT/i.test(v.lang))||vs.find(v=>/^pt/i.test(v.lang));
+  if(ptVoice)u.voice=ptVoice;
+  window.speechSynthesis.speak(u);
+}
+function renderPassport(){
+  const {natObj,plObj,natWord,langPt,sentence,sentenceZh}=buildIdTexts();
+  const langMap=new Map(idState.langs);
+  const safeName=idState.name.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+  return '<section class="passport-box" aria-label="Passaporte M1"><div class="headrow"><h3>Passaporte M1 '+zh('互動葡語護照')+'</h3><div class="pill-row"><button class="lightbtn" data-action="id-speak">🔊 Ouvir '+zh('朗讀自我介紹')+'</button><button class="lightbtn" data-action="id-random">🎲 Surpresa '+zh('隨機角色')+'</button></div></div>'+
+    '<div class="passport-grid"><div class="pick-stack">'+
+      '<div class="pick-group"><span class="pick-label"><span>1. Género '+zh('性別')+'</span><span class="pick-hint">ser + -o/-a</span></span><div class="pill-row">'+
+        '<button class="pick-pill" data-id-gender="f" aria-pressed="'+(idState.gender==='f')+'">♀ Feminino '+zh('· 陰性')+'</button>'+
+        '<button class="pick-pill" data-id-gender="m" aria-pressed="'+(idState.gender==='m')+'">♂ Masculino '+zh('· 陽性')+'</button>'+
       '</div></div>'+
-      '<div class="pick-group"><span class="pick-label">2. Nacionalidade (ser) '+zh('國籍')+'</span><div class="pill-row">'+
-        idNats.map((n,i)=>'<button class="pick-pill" data-id-nat="'+i+'" aria-pressed="'+(idState.nat===i)+'">'+(idState.gender==='f'?n.f:n.m)+'</button>').join('')+
+      '<div class="pick-group g-u4"><span class="pick-label"><span>2. País → Nacionalidade '+zh('國家與國籍')+'</span><span class="pick-hint">U04</span></span><div class="pill-row">'+
+        idNats.map((n,i)=>'<button class="pick-pill" data-id-nat="'+i+'" aria-pressed="'+(idState.nat===i)+'">'+flagIcon(n.code)+' '+n.country+'</button>').join('')+
       '</div></div>'+
-      '<div class="pick-group"><span class="pick-label">3. Naturalidade (de / do / da / dos / das) '+zh('出生地')+'</span><div class="pill-row">'+
-        idPlaces.map((p,i)=>'<button class="pick-pill" data-id-place="'+i+'" aria-pressed="'+(idState.place===i)+'">'+p.prep+' '+p.place+'</button>').join('')+
+      '<div class="pick-group g-u5"><span class="pick-label"><span>3. Lugar → de / do / da / dos / das '+zh('出生地')+'</span><span class="pick-hint">U05</span></span><div class="pill-row">'+
+        idPlaces.map((p,i)=>'<button class="pick-pill" data-id-place="'+i+'" aria-pressed="'+(idState.place===i)+'">'+p.place+'</button>').join('')+
       '</div></div>'+
-      '<div class="pick-group"><span class="pick-label">4. Línguas (falar) '+zh('語言（可複選）')+'</span><div class="pill-row">'+
-        idLangs.map((l,i)=>'<button class="pick-pill" data-id-lang="'+i+'" aria-pressed="'+idState.langs.includes(i)+'">'+l.pt+'</button>').join('')+
-        '<button class="pick-pill" data-id-pouco="1" aria-pressed="'+idState.pouco+'">+ um pouco de '+zh('一點')+'</button>'+
+      '<div class="pick-group g-u6"><span class="pick-label"><span>4. Línguas '+zh('語言')+'</span><span class="pick-hint">1× falo · 2× um pouco '+zh('按兩次變「一點」')+'</span></span><div class="pill-row">'+
+        idLangs.map((l,i)=>{const lvl=langMap.get(i)||0;return '<button class="pick-pill'+(lvl===2?' pouco':'')+'" data-id-lang="'+i+'" aria-pressed="'+(lvl>0)+'">'+(lvl===1?'✓ ':lvl===2?'½ ':'')+l.pt+'</button>'}).join('')+
       '</div></div>'+
     '</div>'+
-    '<div class="id-card"><div class="id-card-head"><div><span class="id-badge">PASSAPORTE M1</span></div>'+art('nata')+'</div>'+
-      '<div class="id-speech">«'+sentence+'»'+zh(sentenceZh)+'</div>'+
-      '<div class="id-meta"><span class="id-chip">ser → Sou '+natWord+'</span><span class="id-chip">'+plObj.art+' → '+plObj.prep+' '+plObj.place+'</span></div>'+
+    '<div class="id-card">'+
+      '<div class="id-cover-top"><span>✦ PASSAPORTE LINGUÍSTICO · M1 ✦</span>'+flagIcon(natObj.code,'id-cover-flag')+'</div>'+
+      '<div class="id-page">'+
+        '<div class="id-bio">'+
+          '<div class="id-photo">'+art('nata')+'<span class="id-gender-tag">'+(idState.gender==='f'?'♀':'♂')+'</span></div>'+
+          '<div><label class="id-name-lbl" for="idName">NOME · CHAMO-ME '+zh('名字')+'</label><input id="idName" class="id-name-in" maxlength="22" value="'+safeName+'" placeholder="O teu nome..."></div>'+
+          '<div class="id-stamp">VISTO<br>'+plObj.stamp+'</div>'+
+        '</div>'+
+        '<div class="id-fields">'+
+          '<div class="id-row r-u4"><span class="id-key">⚑ NACIONALIDADE '+zh('國籍')+'</span><span class="id-val">Sou <mark>'+natWord+'</mark></span><span class="id-rule">'+natObj.country+'</span></div>'+
+          '<div class="id-row r-u5"><span class="id-key">◎ NATURALIDADE '+zh('出生地')+'</span><span class="id-val">Sou <mark>'+plObj.prep+'</mark> '+plObj.place+'</span><span class="id-rule">'+plObj.rule+'</span></div>'+
+          '<div class="id-row r-u6"><span class="id-key">💬 LÍNGUAS '+zh('語言')+'</span><span class="id-val">Falo '+langPt+'</span></div>'+
+        '</div>'+
+      '</div>'+
+      '<div class="id-speech" id="idSpeechBox">«'+sentence+'»'+zh(sentenceZh)+'</div>'+
     '</div></div></section>';
 }
 
@@ -614,12 +685,28 @@ if(d.action==='copy-class-link'){
   else if(note){note.textContent=url}
   sfx('tap');return;
 }
+if(d.action==='id-speak'){speakPassport();return}
 if(d.idGender){idState.gender=d.idGender;sfx('tap');draw();return}
 if(d.idNat!==undefined){idState.nat=Number(d.idNat);sfx('tap');draw();return}
 if(d.idPlace!==undefined){idState.place=Number(d.idPlace);sfx('tap');draw();return}
-if(d.idLang!==undefined){const idx=Number(d.idLang);const i=idState.langs.indexOf(idx);if(i>=0){if(idState.langs.length>1)idState.langs.splice(i,1)}else idState.langs.push(idx);sfx('tap');draw();return}
-if(d.idPouco){idState.pouco=!idState.pouco;sfx('tap');draw();return}
-if(d.action==='id-random'){idState.gender=Math.random()<.5?'f':'m';idState.nat=Math.floor(Math.random()*idNats.length);idState.place=Math.floor(Math.random()*idPlaces.length);const l1=Math.floor(Math.random()*idLangs.length);let l2=Math.floor(Math.random()*idLangs.length);idState.langs=l1===l2?[l1]:[l1,l2];idState.pouco=Math.random()<.6;sfx('tap');draw();return}
+if(d.idLang!==undefined){
+  const idx=Number(d.idLang), posL=idState.langs.findIndex(x=>x[0]===idx);
+  if(posL<0)idState.langs.push([idx,1]);
+  else if(idState.langs[posL][1]===1)idState.langs[posL][1]=2;
+  else if(idState.langs.length>1)idState.langs.splice(posL,1);
+  else idState.langs[posL][1]=1;
+  sfx('tap');draw();return;
+}
+if(d.action==='id-random'){
+  idState.gender=Math.random()<.5?'f':'m';
+  idState.name=idNames[Math.floor(Math.random()*idNames.length)];
+  idState.nat=Math.floor(Math.random()*idNats.length);
+  idState.place=Math.floor(Math.random()*idPlaces.length);
+  const l1=Math.floor(Math.random()*idLangs.length);
+  let l2=Math.floor(Math.random()*idLangs.length);
+  idState.langs=l1===l2?[[l1,1]]:[[l1,1],[l2,Math.random()<.65?2:1]];
+  sfx('tap');draw();return;
+}
 if(d.lab!==undefined){labState[unit]=Number(d.lab);sfx('tap');draw();return}
 if(d.action==='classroom'){openClass();return}if(d.action==='begin-class'){beginClass();return}if(d.action==='new-class'){newClass();return}
 if(['home','practice','comic'].includes(d.action)&&classRoute()){
@@ -632,7 +719,10 @@ switch(d.action){case 'home':mode='home';draw(true);break;case 'comic':case 'pra
 case 'check':if(!draft.trim()||answers[pos]!==undefined)return;stopAudio();const ok=normalize(draft)===normalize(bank[order[pos]].a);answers[pos]=ok;sfx(ok?'ok':'no');saveClassGame();renderQuiz();el.querySelector('[data-action=next]').focus({preventScroll:true});break;
 case 'next':if(answers[pos]===undefined)return;pos++;draft='';tiles=[];saveClassGame();draw(true);break;
 case 'retry':case 'restart':order=d.action==='retry'?order.filter((_,j)=>!answers[j]):bank.map((_,i)=>i);answers=[];pos=0;draft='';tiles=[];draw(true);break}});
-el.addEventListener('input',e=>{if(e.target.id==='entry'){draft=e.target.value;enableCheck();saveClassGame()}});
+el.addEventListener('input',e=>{
+  if(e.target.id==='entry'){draft=e.target.value;enableCheck();saveClassGame();return}
+  if(e.target.id==='idName'){idState.name=e.target.value;const box=document.getElementById('idSpeechBox');if(box){const {sentence,sentenceZh}=buildIdTexts();box.innerHTML='«'+sentence+'»'+zh(sentenceZh)}}
+});
 el.addEventListener('keydown',e=>{
   if(e.key==='Enter'&&e.target.id==='entry'){el.querySelector('[data-action=check]')?.click();return}
 });
