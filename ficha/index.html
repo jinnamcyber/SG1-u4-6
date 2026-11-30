@@ -451,6 +451,8 @@ const btnEdit=document.getElementById('btnEdit');
 const btnPrint=document.getElementById('btnPrint');
 const btnReadOral=document.getElementById('btnReadOral');
 const sheet=document.getElementById('editableSheet');
+const backLink=document.querySelector('.toolbar-badge');
+if(backLink)backLink.href=/\/ficha\b/i.test(location.pathname)?'../':'index.html';
 
 btnZh.addEventListener('click',()=>{
   const on=document.body.classList.toggle('bilingual');
