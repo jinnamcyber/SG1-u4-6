@@ -297,10 +297,16 @@ function saveClassGame(){
   if(track!=='classroom'||!classGame)return;
   try{localStorage.setItem(classKey,JSON.stringify({...classGame,pos,answers,draft,tiles}))}catch{}
 }
+function onClassPath(){
+  return /\/turma(?:\/index\.html|\/)?$/.test(location.pathname);
+}
+function classRoute(){
+  return location.hash==='#turma'||onClassPath();
+}
 function openClass(){
   mode='classroom';
   if(classGame)switchTrack('classroom');
-  history.replaceState(null,'','#turma');
+  if(!classRoute())history.replaceState(null,'','#turma');
   draw(true);
 }
 function beginClass(){
@@ -373,7 +379,10 @@ function nextButton(){return '<button class="darkbtn" data-action="next">'+(pos=
 function showVerdict(){const q=bank[order[pos]],ok=answers[pos];el.querySelector('#verdict').innerHTML='<div class="feedback '+(ok?'ok':'')+'"><strong>'+(ok?'✓ Certo!':'Resposta correta: '+q.a)+'</strong><p>'+q.why+zh(q.whyzh)+'</p></div>'}
 function renderResult(){if(mode==='classroom'){el.innerHTML='<article class="panel quiz results">'+scoreBoard()+'<p>Respostas certas: '+answers.filter(Boolean).length+' / '+order.length+' '+zh('全班合共答對的題數')+'</p></article>';return}const correct=answers.filter(Boolean).length;const misses=order.filter((_,j)=>!answers[j]);el.innerHTML='<article class="panel quiz results"><div class="unit">RESULTADO '+zh('本輪成績')+'</div><h2>'+correct+' de '+order.length+' respostas certas</h2><ul>'+topics.map((t,k)=>{const ids=order.map((n,j)=>bank[n].u===k?j:-1).filter(j=>j>=0);return ids.length?'<li>'+t.name+' · '+ids.filter(j=>answers[j]).length+' / '+ids.length+'</li>':''}).join('')+'</ul><div class="actions">'+(misses.length?'<button class="darkbtn" data-action="retry">Rever as que falhei '+zh('重做錯題')+'</button>':'')+'<button class="lightbtn" data-action="restart">Repetir esta série '+zh('重做本組')+'</button></div></article>'}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(b.id==='zh'){const v=document.body.classList.toggle('bilingual');b.setAttribute('aria-pressed',v);b.textContent=v?'中文字幕 ✓':'中文字幕';return}if(d.action==='classroom'){openClass();return}if(d.action==='begin-class'){beginClass();return}if(d.action==='new-class'){newClass();return}
-if(['home','practice','comic'].includes(d.action)&&location.hash==='#turma')history.replaceState(null,'',location.pathname+location.search);
+if(['home','practice','comic'].includes(d.action)&&classRoute()){
+  const mainPath=onClassPath()?new URL('../',location.href).pathname:location.pathname;
+  history.replaceState(null,'',mainPath+location.search);
+}
 if(d.sound){play(d.sound,b);return}if(d.unit!==undefined){unit=Number(d.unit);mode='ref';draw(true);return}
 if(d.opt!==undefined){draft=bank[order[pos]].opts[Number(d.opt)];el.querySelectorAll('.opt').forEach(btn=>btn.setAttribute('aria-pressed',btn===b));enableCheck();saveClassGame();return}
 if(d.add!==undefined||d.remove!==undefined){if(d.add!==undefined)tiles.push(Number(d.add));else tiles.splice(Number(d.remove),1);drawTiles();enableCheck();saveClassGame();return}
@@ -383,5 +392,11 @@ case 'next':if(answers[pos]===undefined)return;pos++;draft='';tiles=[];saveClass
 case 'retry':case 'restart':order=d.action==='retry'?order.filter((_,j)=>!answers[j]):bank.map((_,i)=>i);answers=[];pos=0;draft='';tiles=[];draw(true);break}});
 el.addEventListener('input',e=>{if(e.target.id==='entry'){draft=e.target.value;enableCheck();saveClassGame()}});
 el.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='entry')el.querySelector('[data-action=check]')?.click()});
-if(location.hash==='#turma'){openClass()}else{draw()}
+function followAddress(){
+  if(classRoute()){openClass();return}
+  if(mode==='classroom')mode='home';
+  draw();
+}
+window.addEventListener('hashchange',followAddress);
+followAddress();
 </script></body></html>
