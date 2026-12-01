@@ -146,15 +146,15 @@ h2,h3{font-family:"Avenir Next",Arial,sans-serif;font-weight:700;letter-spacing:
   display:flex;flex-direction:column;justify-content:space-between;
   position:relative;box-sizing:border-box;
 }
-.ws-topmeta{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;font-size:16px;line-height:1.35;margin-bottom:8px}
+.ws-topmeta{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;font-size:16px;line-height:1.3;margin-bottom:6px}
 .ws-topmeta-r{text-align:right}
-.ws-hero{display:grid;grid-template-columns:250px 1fr;gap:14px;align-items:center;margin-bottom:8px}
-.ws-titlebox{border:3px solid #111;padding:4px}
-.ws-titlebox-in{border:1.2px solid #111;padding:14px 12px;text-align:center}
-.ws-titlebox h1{margin:0;font:700 34px/1.06 Georgia,"Times New Roman",serif;letter-spacing:-.02em;color:#111}
-.ws-titlebox p{margin:10px 0 0;font-size:16px;color:#222}
-.ws-hero-img{width:100%;height:142px;object-fit:cover;object-position:center 22%;display:block;border-radius:4px}
-.ws-idbar{border-top:2.4px solid #111;padding:8px 0 6px;display:flex;gap:12px;flex-wrap:wrap;font-size:16px;font-weight:700;margin-bottom:4px}
+.ws-hero{display:grid;grid-template-columns:228px 1fr;gap:14px;align-items:center;margin-bottom:5px}
+.ws-titlebox{border:3px solid #111;padding:3px}
+.ws-titlebox-in{border:1.2px solid #111;padding:8px 10px;text-align:center}
+.ws-titlebox h1{margin:0;font:700 30px/1.04 Georgia,"Times New Roman",serif;letter-spacing:-.02em;color:#111}
+.ws-titlebox p{margin:5px 0 0;font-size:16px;color:#222}
+.ws-hero-img{width:100%;height:92px;object-fit:cover;object-position:center 22%;display:block;border-radius:4px}
+.ws-idbar{border-top:2.4px solid #111;padding:6px 0 5px;display:flex;gap:12px;flex-wrap:wrap;font-size:16px;font-weight:700;margin-bottom:3px}
 .ws-idbar span{white-space:nowrap}
 .ws-idline{display:inline-block;border-bottom:1.5px solid #111;min-width:95px}
 .ws-idline.lg{min-width:185px}
@@ -163,8 +163,8 @@ h2,h3{font-family:"Avenir Next",Arial,sans-serif;font-weight:700;letter-spacing:
 /* Left-margin spine + numbered circles */
 .ws-body{position:relative;padding-left:28px;flex:1}
 .ws-body:before{content:"";position:absolute;left:11px;top:6px;bottom:4px;width:3px;background:#111}
-.ws-sec{position:relative;margin-bottom:13px}
-.ws-sec:last-child{margin-bottom:4px}
+.ws-sec{position:relative;margin-bottom:10px}
+.ws-sec:last-child{margin-bottom:2px}
 .ws-num{
   position:absolute;left:-28px;top:1px;
   width:25px;height:25px;border-radius:50%;
@@ -174,47 +174,49 @@ h2,h3{font-family:"Avenir Next",Arial,sans-serif;font-weight:700;letter-spacing:
 }
 .ws-shdr{
   display:flex;justify-content:space-between;align-items:baseline;gap:10px;
-  border-bottom:1.6px solid #111;padding-bottom:3px;margin-bottom:7px;
+  border-bottom:1.6px solid #111;padding-bottom:2px;margin-bottom:5px;
 }
-.ws-shdr h2{margin:0;font:600 22px/1.15 Georgia,"Times New Roman",serif;color:#111;letter-spacing:-.01em}
+.ws-shdr h2{margin:0;font:600 21px/1.15 Georgia,"Times New Roman",serif;color:#111;letter-spacing:-.01em}
 .ws-stag{font-size:16px;color:#222;font-weight:500}
-.ws-inst{margin:5px 0 7px;font-size:16px}
+.ws-inst{margin:4px 0 6px;font-size:16px}
 .ws-inst b{font-weight:800}
 
 /* Study boxes, dashed boxes, tables */
-.ws-note{border:1.5px solid #111;border-radius:10px;padding:7px 12px;margin:5px 0 8px;font-size:16px;line-height:1.42;background:#fff}
-.ws-dashbox{border:1.4px dashed #333;border-radius:10px;padding:7px 12px;margin:5px 0 8px;font-size:16px;line-height:1.45}
-.ws-wbank{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;font-weight:800}
-.ws-tbl-wrap{border:1.5px solid #111;border-radius:10px;overflow:hidden;margin:6px 0 9px}
+.ws-note{border:1.5px solid #111;border-radius:10px;padding:6px 11px;margin:4px 0 6px;font-size:16px;line-height:1.38;background:#fff}
+.ws-dashbox{border:1.4px dashed #333;border-radius:10px;padding:6px 11px;margin:4px 0 6px;font-size:16px;line-height:1.4}
+.ws-wbank{display:flex;flex-wrap:wrap;gap:5px 16px;justify-content:center;font-weight:800}
+.ws-tbl-wrap{border:1.5px solid #111;border-radius:10px;overflow:hidden;margin:5px 0 4px}
 .ws-tbl{width:100%;border-collapse:collapse;font-size:16px}
-.ws-tbl th,.ws-tbl td{border-bottom:1.2px solid #222;border-right:1.2px solid #222;padding:5px 9px;text-align:left;vertical-align:middle}
+.ws-tbl th,.ws-tbl td{border-bottom:1.2px solid #222;border-right:1.2px solid #222;padding:3.5px 7px;text-align:left;vertical-align:middle}
 .ws-tbl th:last-child,.ws-tbl td:last-child{border-right:0}
 .ws-tbl tr:last-child td{border-bottom:0}
 .ws-tbl th{font-weight:800;background:#f7f7f7}
 
-/* Flag cards */
-.ws-flags{display:grid;grid-template-columns:repeat(3,1fr);gap:9px 12px;margin:6px 0 4px}
-.ws-fcard{display:flex;flex-direction:column;gap:3px}
-.ws-fbox{border:1.8px solid #111;border-radius:8px;padding:6px;display:grid;place-items:center;background:#fff}
-.ws-flag-svg{width:88px;height:56px;display:block}
-.ws-fcap{display:flex;align-items:baseline;gap:5px;font-weight:800;font-size:16px}
+/* Flag cards (6-across row matching Pela cidade Page 1) */
+.ws-flags{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:5px 0 6px}
+.ws-fcard{display:flex;flex-direction:column;gap:2px}
+.ws-fbox{border:1.8px solid #111;border-radius:8px;padding:5px;display:grid;place-items:center;background:#fff}
+.ws-flag-svg{width:100%;max-width:74px;height:40px;display:block}
+.ws-fcap{font-weight:800;font-size:16px;line-height:1.15;margin-top:1px}
+.ws-fline{display:block;width:100%;border-bottom:1.5px dashed #111;min-height:22px;font-size:16px;line-height:1.2;text-align:left}
 
 /* Contraction diagram (Page 3) */
-.ws-diag{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:6px 0 9px;text-align:center}
-.ws-dcard{border:1.6px solid #111;border-radius:9px;padding:6px 5px;font-size:16px;line-height:1.3}
-.ws-dcard strong{display:block;font-size:18px;margin-top:3px;padding-top:3px;border-top:1.2px dashed #444}
+.ws-diag{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:4px 0 7px;text-align:center}
+.ws-dcard{border:1.6px solid #111;border-radius:9px;padding:5px 4px;font-size:16px;line-height:1.25}
+.ws-dcard small{font-size:16px;display:block}
+.ws-dcard strong{display:block;font-size:17px;margin-top:2px;padding-top:2px;border-top:1.2px dashed #444}
 
 /* Lists, blanks, right-side answer slots */
-.ws-list{margin:4px 0;padding:0;list-style:none}
-.ws-list li{margin:6px 0;line-height:1.52}
-.ws-list.tight li{margin:4.5px 0}
-.ws-two{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}
-.ws-slot{cursor:pointer;display:inline-block;vertical-align:baseline;text-align:center;min-height:22px}
-.ws-blank{min-width:105px;border-bottom:1.5px dashed #111;padding:0 5px}
-.ws-blank.sm{min-width:66px}
-.ws-blank.lg{min-width:170px}
-.ws-line{display:block;width:100%;border-bottom:1.5px dashed #111;min-height:25px;margin:3px 0 7px;text-align:left;padding:1px 6px}
-.ws-row-r{display:grid;grid-template-columns:1fr 64px;gap:10px;align-items:end;margin:5px 0}
+.ws-list{margin:3px 0;padding:0;list-style:none}
+.ws-list li{margin:5px 0;line-height:1.46}
+.ws-list.tight li{margin:3.5px 0;line-height:1.4}
+.ws-two{display:grid;grid-template-columns:1fr 1fr;gap:3px 18px}
+.ws-slot{cursor:pointer;display:inline-block;vertical-align:baseline;text-align:center;min-height:21px}
+.ws-blank{min-width:102px;border-bottom:1.5px dashed #111;padding:0 4px}
+.ws-blank.sm{min-width:64px}
+.ws-blank.lg{min-width:165px}
+.ws-line{display:block;width:100%;border-bottom:1.5px dashed #111;min-height:24px;margin:2px 0 6px;text-align:left;padding:1px 6px}
+.ws-row-r{display:grid;grid-template-columns:1fr 64px;gap:10px;align-items:end;margin:3.5px 0}
 .ws-row-r .ws-leader{border-bottom:1px dashed #666;padding-bottom:1px}
 .ws-rslot{border-bottom:1.7px dashed #111;min-height:23px;text-align:center;font-weight:800}
 
@@ -238,24 +240,25 @@ h2,h3{font-family:"Avenir Next",Arial,sans-serif;font-weight:700;letter-spacing:
 .ws-pnum{font:800 16px/1 "Avenir Next",Arial,sans-serif;white-space:nowrap}
 
 /* Interactive Answer Reveal */
-.ws-ans{visibility:hidden;color:#b81d24;font-weight:800}
-.ws-show-all .ws-ans,.ws-slot.ws-on .ws-ans{visibility:visible}
+.ws-ans{display:none;color:#b81d24;font-weight:800}
+.ws-show-all .ws-ans,.ws-slot.ws-on .ws-ans{display:inline}
 .ws-slot:hover{background:#fff8cc}
 
 @media(max-width:780px){
   .ws-page{width:100%;min-height:0;padding:16px}
   .ws-hero{grid-template-columns:1fr}
-  .ws-flags{grid-template-columns:repeat(2,1fr)}
+  .ws-flags{grid-template-columns:repeat(3,1fr)}
   .ws-diag{grid-template-columns:repeat(2,1fr)}
   .ws-two{grid-template-columns:1fr}
   .ws-tbl-wrap{overflow-x:auto}
 }
+@page{size:210mm 297mm;margin:0}
 @media print{
-  @page{size:A4;margin:0}
   body{background:#fff!important;margin:0!important}
   .ws-screen-bar{display:none!important}
-  .ws-page{box-shadow:none!important;margin:0!important;width:210mm!important;height:297mm!important;min-height:297mm!important;padding:10.5mm 13mm 9.5mm 13mm!important;page-break-after:always;break-after:page}
+  .ws-page{display:block!important;position:relative!important;box-shadow:none!important;margin:0!important;width:210mm!important;height:296.5mm!important;min-height:0!important;padding:8.5mm 12.5mm 16mm 12.5mm!important;overflow:hidden!important;page-break-after:always;break-after:page}
   .ws-page:last-child{page-break-after:auto;break-after:auto}
+  .ws-foot{position:absolute!important;left:12.5mm!important;right:12.5mm!important;bottom:7mm!important;margin:0!important;background:#fff}
   .ws-slot:hover{background:transparent!important}
 }
 
@@ -343,7 +346,7 @@ h2,h3{font-family:"Avenir Next",Arial,sans-serif;font-weight:700;letter-spacing:
         <div class="ws-dashbox ws-wbank">
           <span>O Japão</span><span>A China</span><span>Portugal</span><span>O Brasil</span><span>A França</span><span>As Filipinas</span><span>Os Estados Unidos da América</span>
         </div>
-        <div class="ws-flags"><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 1"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><rect x="1" y="1" width="29" height="58" fill="#222"/><line x1="60" y1="1" x2="60" y2="59" stroke="#111" stroke-width="1.8"/><path d="M64 6h21M64 12h21M64 18h21M64 24h21M64 30h21M64 36h21M64 42h21M64 48h21M64 54h21" stroke="#555" stroke-width="1.4"/></svg></div><div class="ws-fcap"><span>1.</span><span class="ws-slot ws-blank lg" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">A França</span></span></div></div><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 2"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><polygon points="18,9 20.6,17 29,17 22.2,21.8 24.8,29.8 18,25 11.2,29.8 13.8,21.8 7,17 15.4,17" fill="#111"/><circle cx="34" cy="8" r="2.2" fill="#111"/><circle cx="39" cy="14" r="2.2" fill="#111"/><circle cx="39" cy="22" r="2.2" fill="#111"/><circle cx="34" cy="28" r="2.2" fill="#111"/></svg></div><div class="ws-fcap"><span>2.</span><span class="ws-slot ws-blank lg" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">A China</span></span></div></div><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 3"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><polygon points="45,7 81,30 45,53 9,30" fill="none" stroke="#111" stroke-width="2.2"/><circle cx="45" cy="30" r="11.5" fill="none" stroke="#111" stroke-width="2"/><path d="M34 28q11-5 22 4" fill="none" stroke="#111" stroke-width="2.2"/></svg></div><div class="ws-fcap"><span>3.</span><span class="ws-slot ws-blank lg" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">O Brasil</span></span></div></div><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 4"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><line x1="34" y1="1" x2="34" y2="59" stroke="#111" stroke-width="2"/><circle cx="34" cy="30" r="12" fill="#fff" stroke="#111" stroke-width="2"/><circle cx="34" cy="30" r="8.5" fill="none" stroke="#111" stroke-width="1.3"/><path d="M29 24h10v10q0 5-5 6q-5-1-5-6z" fill="#fff" stroke="#111" stroke-width="1.8"/></svg></div><div class="ws-fcap"><span>4.</span><span class="ws-slot ws-blank lg" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Portugal</span></span></div></div><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 5"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><circle cx="45" cy="30" r="14" fill="#111"/></svg></div><div class="ws-fcap"><span>5.</span><span class="ws-slot ws-blank lg" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">O Japão</span></span></div></div><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 6"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><path d="M1 10h88M1 19h88M1 28h88M1 37h88M1 46h88M1 54h88" stroke="#111" stroke-width="2.2"/><rect x="1" y="1" width="38" height="31" fill="#111"/><circle cx="9" cy="8" r="1.6" fill="#fff"/><circle cx="19" cy="8" r="1.6" fill="#fff"/><circle cx="29" cy="8" r="1.6" fill="#fff"/><circle cx="14" cy="16" r="1.6" fill="#fff"/><circle cx="24" cy="16" r="1.6" fill="#fff"/><circle cx="9" cy="24" r="1.6" fill="#fff"/><circle cx="19" cy="24" r="1.6" fill="#fff"/><circle cx="29" cy="24" r="1.6" fill="#fff"/></svg></div><div class="ws-fcap"><span>6.</span><span class="ws-slot ws-blank lg" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Os Estados Unidos da América</span></span></div></div></div>
+        <div class="ws-flags"><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 1"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><rect x="1" y="1" width="29" height="58" fill="#222"/><line x1="60" y1="1" x2="60" y2="59" stroke="#111" stroke-width="1.8"/><path d="M64 6h21M64 12h21M64 18h21M64 24h21M64 30h21M64 36h21M64 42h21M64 48h21M64 54h21" stroke="#555" stroke-width="1.4"/></svg></div><div class="ws-fcap">1.</div><span class="ws-slot ws-fline" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">A França</span></span></div><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 2"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><polygon points="18,9 20.6,17 29,17 22.2,21.8 24.8,29.8 18,25 11.2,29.8 13.8,21.8 7,17 15.4,17" fill="#111"/><circle cx="34" cy="8" r="2.2" fill="#111"/><circle cx="39" cy="14" r="2.2" fill="#111"/><circle cx="39" cy="22" r="2.2" fill="#111"/><circle cx="34" cy="28" r="2.2" fill="#111"/></svg></div><div class="ws-fcap">2.</div><span class="ws-slot ws-fline" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">A China</span></span></div><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 3"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><polygon points="45,7 81,30 45,53 9,30" fill="none" stroke="#111" stroke-width="2.2"/><circle cx="45" cy="30" r="11.5" fill="none" stroke="#111" stroke-width="2"/><path d="M34 28q11-5 22 4" fill="none" stroke="#111" stroke-width="2.2"/></svg></div><div class="ws-fcap">3.</div><span class="ws-slot ws-fline" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">O Brasil</span></span></div><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 4"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><line x1="34" y1="1" x2="34" y2="59" stroke="#111" stroke-width="2"/><circle cx="34" cy="30" r="12" fill="#fff" stroke="#111" stroke-width="2"/><circle cx="34" cy="30" r="8.5" fill="none" stroke="#111" stroke-width="1.3"/><path d="M29 24h10v10q0 5-5 6q-5-1-5-6z" fill="#fff" stroke="#111" stroke-width="1.8"/></svg></div><div class="ws-fcap">4.</div><span class="ws-slot ws-fline" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Portugal</span></span></div><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 5"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><circle cx="45" cy="30" r="14" fill="#111"/></svg></div><div class="ws-fcap">5.</div><span class="ws-slot ws-fline" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">O Japão</span></span></div><div class="ws-fcard"><div class="ws-fbox"><svg viewBox="0 0 90 60" class="ws-flag-svg" aria-label="Bandeira 6"><rect x="1" y="1" width="88" height="58" fill="#fff" stroke="#111" stroke-width="2"/><path d="M1 10h88M1 19h88M1 28h88M1 37h88M1 46h88M1 54h88" stroke="#111" stroke-width="2.2"/><rect x="1" y="1" width="38" height="31" fill="#111"/><circle cx="9" cy="8" r="1.6" fill="#fff"/><circle cx="19" cy="8" r="1.6" fill="#fff"/><circle cx="29" cy="8" r="1.6" fill="#fff"/><circle cx="14" cy="16" r="1.6" fill="#fff"/><circle cx="24" cy="16" r="1.6" fill="#fff"/><circle cx="9" cy="24" r="1.6" fill="#fff"/><circle cx="19" cy="24" r="1.6" fill="#fff"/><circle cx="29" cy="24" r="1.6" fill="#fff"/></svg></div><div class="ws-fcap">6.</div><span class="ws-slot ws-fline" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Os Estados Unidos da América</span></span></div></div>
       </section>
 
       <section class="ws-sec">
@@ -445,13 +448,13 @@ h2,h3{font-family:"Avenir Next",Arial,sans-serif;font-weight:700;letter-spacing:
         <span>Que</span><span>Qual</span><span>Quantos</span><span>Quem</span><span>Como</span><span>De onde</span>
       </div>
       <p class="ws-inst"><b>Completa cada pergunta com o interrogativo adequado.</b> <span class="zh">從框內選出正確疑問詞填空。</span></p>
-      <ul class="ws-list">
-        <li><b>1.</b> <span class="ws-slot ws-blank" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Como</span></span> é que ela se chama? — Chama-se Beatriz.</li>
-        <li><b>2.</b> <span class="ws-slot ws-blank" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">De onde</span></span> são a Emi e a Yui? — Elas são das Filipinas.</li>
-        <li><b>3.</b> <span class="ws-slot ws-blank" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Quantos</span></span> anos tens? — Tenho catorze anos.</li>
-        <li><b>4.</b> <span class="ws-slot ws-blank" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Que</span></span> línguas falas? — Falo cantonês e inglês.</li>
-        <li><b>5.</b> <span class="ws-slot ws-blank" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Qual</span></span> é a tua nacionalidade? — Sou portuguesa.</li>
-        <li><b>6.</b> <span class="ws-slot ws-blank" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Quem</span></span> é ele? — Ele é o Tiago.</li>
+      <ul class="ws-list ws-two">
+        <li><b>1.</b> <span class="ws-slot ws-blank sm" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Como</span></span> se chama ela? (Beatriz)</li>
+        <li><b>2.</b> <span class="ws-slot ws-blank sm" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">De onde</span></span> são elas? (das Filipinas)</li>
+        <li><b>3.</b> <span class="ws-slot ws-blank sm" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Quantos</span></span> anos tens? (14 anos)</li>
+        <li><b>4.</b> <span class="ws-slot ws-blank sm" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Que</span></span> línguas falas? (cantonês)</li>
+        <li><b>5.</b> <span class="ws-slot ws-blank sm" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Qual</span></span> é a nacionalidade? (portuguesa)</li>
+        <li><b>6.</b> <span class="ws-slot ws-blank sm" tabindex="0" role="button" title="Clicar para mostrar/ocultar resposta"><span class="ws-ans">Quem</span></span> é ele? (o Tiago)</li>
       </ul>
     </section>
 
